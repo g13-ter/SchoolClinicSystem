@@ -1,0 +1,26 @@
+﻿# Dependencies
+**/node_modules/
+
+# Local secrets and environment files
+**/.env
+**/.env.*
+!**/.env.example
+*.local
+
+# Build output and coverage
+**/dist/
+**/dist-ssr/
+**/build/
+**/coverage/
+
+# Logs and generated backups
+**/logs/
+**/*.log
+backend/backups/
+backend/*.scb
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
